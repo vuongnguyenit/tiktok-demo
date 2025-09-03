@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>TikTok Demo Swipe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="video-container">
+      <video autoplay muted loop playsinline></video>
+      <div class="actions">
+        <div class="action-btn like">❤️ <span>10</span></div>
+        <div class="action-btn comment">💬 <span>2</span></div>
+      </div>
+    </div>
+
+    <div class="overlay-bg" id="overlayBg"></div>
+
+    <div class="comments-popup" id="commentsPopup">
+      <div class="comments-header">
+        <span>Bình luận</span>
+        <span id="closeComments" style="cursor:pointer">✖</span>
+      </div>
+      <div class="comments-body" id="commentsBody">
+        <div class="comment"><strong>@alice</strong>Video hay quá!</div>
+        <div class="comment"><strong>@bob</strong>Nhạc bắt tai 👍</div>
+      </div>
+      <div class="comments-footer">
+        <input type="text" id="commentInput" placeholder="Viết bình luận..." />
+        <button id="sendComment">Gửi</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
